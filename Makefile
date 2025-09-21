@@ -1,6 +1,6 @@
 ORCHESTRA = instruments.orc
 
-SCORES = bach.sco tallis.sco
+SCORES = bach.sco tallis.sco contrapunctus.sco
 WAV = $(SCORES:.sco=.wav)
 MP3 = $(SCORES:.sco=.mp3)
 
